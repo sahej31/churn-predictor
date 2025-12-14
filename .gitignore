@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+artifacts/
+runs/
+.DS_Store
+Thumbs.db
+.vscode/
+data/*.csv
+!data/sample_churn.csv
